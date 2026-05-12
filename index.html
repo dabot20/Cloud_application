@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Mastery Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <div id="start-screen" class="screen active">
+            <h1>💻 IT Mastery Quiz</h1>
+            <p>Test your Information Technology knowledge!</p>
+            <ul class="instructions">
+                <li>15 Randomized Questions (MCQ & True/False)</li>
+                <li>You have 15 seconds per question.</li>
+                <li>Earn 10 points for each correct answer.</li>
+            </ul>
+            <button id="start-btn" class="btn primary-btn">Start Quiz</button>
+            <button id="view-leaderboard-btn" class="btn secondary-btn">View Leaderboard</button>
+        </div>
+        
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+
+                <div class="stat">⏱️ Time: <span id="time-left">15</span>s</div>
+                <div class="stat">⭐ Score: <span id="score">0</span></div>
+            </div>
+            
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+            
+            
+            <p id="question-counter">Question 1 / 15</p>
+            <h2 id="question-text">Question goes here?</h2>
+            
+            <div id="answer-buttons" class="btn-grid">
+                </div>
+                <button id="in-game-back-btn" class="back-btn">⬅ EXIT</button> <div class="quiz-header"></div>
+        </div>
+            
+
+        <div id="result-screen" class="screen">
+            <h2>Quiz Completed! 🎉</h2>
+            <div class="final-score-box">
+                <p>Your Score: <span id="final-score">0</span> / 150</p>
+                <p>Badge Earned: <strong id="badge-display">Novice</strong></p>
+            </div>
+            
+            <div class="leaderboard">
+                <h3>🏆 Local Leaderboard</h3>
+                <ul id="leaderboard-list"></ul>
+            </div>
+
+            <button id="home-btn" class="btn primary-btn">back to home</button>
+            
+        </div>
+
+        <div id="leaderboard-screen" class="screen">
+            <h2>🏆 Top Players</h2>
+        <div class="leaderboard-container">
+            <ul id="global-leaderboard-list">
+            </ul>
+       </div>
+           <button id="leaderboard-back-btn" class="btn primary-btn">Back to Home</button>
+      </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+

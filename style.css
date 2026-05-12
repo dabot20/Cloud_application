@@ -1,0 +1,190 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap'); */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+/* Mobile-first container */
+.app-container {
+    background: #fff;
+    width: 100%;
+    max-width: 400px;
+    min-height: 600px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 30px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.screen {
+    display: none;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.screen.active {
+    display: block;
+}
+
+/* Typography & Layout */
+h1, h2, h3 { color: #2c3e50; margin-bottom: 15px; text-align: center; }
+p { margin-bottom: 20px; text-align: center; color: #555; }
+.instructions { list-style: inside; margin-bottom: 30px; color: #666; font-size: 0.9rem;}
+
+/* Responsive Buttons */
+.btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.primary-btn {
+    background: #6c5ce7;
+    color: white;
+    margin-top: 20px;
+}
+
+.primary-btn:hover { background: #5b4bc4; }
+.primary-btn:active { transform: scale(0.98); }
+
+.answer-btn {
+    background: #f1f2f6;
+    color: #333;
+    border: 2px solid transparent;
+}
+
+.answer-btn:hover { background: #0984e3; }
+.answer-btn:active { transform: scale(0.98); }
+
+/* Instant Feedback States */
+.answer-btn.correct { background: #00b894; color: white; border-color: #00b894; }
+.answer-btn.wrong { background: #d63031; color: white; border-color: #d63031; }
+
+/* Quiz HUD */
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Gamification Progress Bar */
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: #dfe6e9;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    height: 100%;
+    background: #0984e3;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+/* Results & Leaderboard */
+.final-score-box {
+    background: #f9ca24;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.leaderboard {
+    background: #f1f2f6;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.leaderboard ul { list-style: none; }
+.leaderboard li {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* In-Game Back Button */
+.back-btn {
+    background: transparent;
+    color: #767679;
+    border: 2px solid #767679;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    margin-bottom: 15px;
+    transition: all 0.2s ease;
+    font-weight: 600;
+    margin-left: 140px;
+    margin-top: 50px;
+    
+}
+
+.back-btn:hover {
+    background: #0984e3;
+    color: white;
+}
+.secondary-btn {
+   background: #6c5ce7;
+    color: white;
+    margin-top: 20px;
+
+}
+
+.secondary-btn:hover { background-color: #5b4bc4; }
+.secondary-btn:active { transform: scale(0.98); }
+
+
+.leaderboard-container {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    min-height: 200px;
+}
+
+#global-leaderboard-list {
+    list-style: none;
+}
+
+#global-leaderboard-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    font-weight: 600;
+}
+
+#global-leaderboard-list li:nth-child(1) { color: #f1c40f; font-size: 1.2rem; } /* Gold */
+#global-leaderboard-list li:nth-child(2) { color: #95a5a6; } /* Silver */
+#global-leaderboard-list li:nth-child(3) { color: #e67e22; } /* Bronze */
+
